@@ -1,0 +1,2 @@
+# freebirdhub.wiki_and_common_issues
+wiki_and_common_issues
